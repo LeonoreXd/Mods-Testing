@@ -2351,6 +2351,70 @@ dependencies = [
 ]
 
 [[package]]
+name = "mods-test"
+version = "1.17.0"
+dependencies = [
+ "actix-web",
+ "anyhow",
+ "average",
+ "aws-sign-v4",
+ "axum",
+ "axum-server",
+ "base64",
+ "byte-unit",
+ "bytes",
+ "chrono",
+ "clap",
+ "clap-cargo",
+ "clap_complete",
+ "ctor",
+ "float-cmp",
+ "float-ord",
+ "h3",
+ "h3-quinn",
+ "hickory-resolver",
+ "http 1.5.0",
+ "http-body-util",
+ "http-mitm-proxy",
+ "humantime",
+ "hyper",
+ "hyper-util",
+ "jsonschema",
+ "kanal",
+ "libc",
+ "native-tls",
+ "num_cpus",
+ "predicates",
+ "quinn",
+ "quinn-proto",
+ "rand 0.10.3",
+ "rand_regex",
+ "ratatui",
+ "rcgen",
+ "regex",
+ "regex-syntax",
+ "rlimit",
+ "rstest",
+ "rstest_reuse",
+ "rusqlite",
+ "rustls",
+ "rustls-native-certs",
+ "rustls-pki-types",
+ "serde",
+ "serde_json",
+ "socket2",
+ "tempfile",
+ "thiserror",
+ "tikv-jemallocator",
+ "tokio",
+ "tokio-native-tls",
+ "tokio-rustls",
+ "tokio-util",
+ "tokio-vsock",
+ "url",
+]
+
+[[package]]
 name = "moka"
 version = "0.12.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2527,70 +2591,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cabcc654086861f9e1bc5115258de62ef92c79b20f4615a1b0cc57c4e82027d4"
 dependencies = [
  "libc",
-]
-
-[[package]]
-name = "mods-test"
-version = "1.17.0"
-dependencies = [
- "actix-web",
- "anyhow",
- "average",
- "aws-sign-v4",
- "axum",
- "axum-server",
- "base64",
- "byte-unit",
- "bytes",
- "chrono",
- "clap",
- "clap-cargo",
- "clap_complete",
- "ctor",
- "float-cmp",
- "float-ord",
- "h3",
- "h3-quinn",
- "hickory-resolver",
- "http 1.5.0",
- "http-body-util",
- "http-mitm-proxy",
- "humantime",
- "hyper",
- "hyper-util",
- "jsonschema",
- "kanal",
- "libc",
- "native-tls",
- "num_cpus",
- "predicates",
- "quinn",
- "quinn-proto",
- "rand 0.10.3",
- "rand_regex",
- "ratatui",
- "rcgen",
- "regex",
- "regex-syntax",
- "rlimit",
- "rstest",
- "rstest_reuse",
- "rusqlite",
- "rustls",
- "rustls-native-certs",
- "rustls-pki-types",
- "serde",
- "serde_json",
- "socket2",
- "tempfile",
- "thiserror",
- "tikv-jemallocator",
- "tokio",
- "tokio-native-tls",
- "tokio-rustls",
- "tokio-util",
- "tokio-vsock",
- "url",
 ]
 
 [[package]]
@@ -3235,9 +3235,9 @@ dependencies = [
 
 [[package]]
 name = "rlimit"
-version = "0.11.0"
+version = "0.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f35ee2729c56bb610f6dba436bf78135f728b7373bdffae2ec815b2d3eb98cc3"
+checksum = "89be6f31978e7fb890f29af88b6040c1524cb9b254d20724190c2bb4d438d550"
 dependencies = [
  "libc",
 ]
