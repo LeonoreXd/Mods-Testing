@@ -1,4 +1,4 @@
-name: Publish
+ name: Publish
 
 on:
   push:
@@ -139,7 +139,7 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: aarch64-linux-android
-      - uses: android-actions/setup-android@v3
+      - uses: android-actions/setup-android@v4
       - name: Install Android NDK
         run: sdkmanager "ndk;27.2.12479018"
       - name: Configure Android linker
